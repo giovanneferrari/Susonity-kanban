@@ -21,7 +21,7 @@ button:hover { border-color: var(--accent); }
 .brand { display: flex; align-items: center; gap: 13px; min-width: 0; }
 .brand > div { min-width: 0; }
 .logo { display: grid; place-items: center; padding-right: 13px; border-right: 1px solid #ffffff65; flex: none; }
-.logo img { display: block; width: clamp(96px, 15vw, 176px); height: auto; filter: brightness(0) invert(1); }
+.logo img { display: block; width: clamp(96px, 13vw, 144px); height: auto; }
 .workspace { display: block; font-size: 13px; color: var(--muted); }
 h1 { font-size: clamp(19px, 3vw, 27px); line-height: 1.15; letter-spacing: -.03em; margin: 3px 0 0; overflow-wrap: anywhere; }
 h2, h3, p { margin: 0; }
