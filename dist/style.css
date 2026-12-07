@@ -21,7 +21,7 @@ button:hover { border-color: var(--accent); }
 .brand { display: flex; align-items: center; gap: 13px; min-width: 0; }
 .brand > div { min-width: 0; }
 .logo { display: grid; place-items: center; padding-right: 13px; border-right: 1px solid #ffffff65; flex: none; }
-.logo img { display: block; }
+.logo img { display: block; width: clamp(96px, 15vw, 176px); height: auto; filter: brightness(0) invert(1); }
 .workspace { display: block; font-size: 13px; color: var(--muted); }
 h1 { font-size: clamp(19px, 3vw, 27px); line-height: 1.15; letter-spacing: -.03em; margin: 3px 0 0; overflow-wrap: anywhere; }
 h2, h3, p { margin: 0; }
@@ -113,7 +113,8 @@ legend { font-weight: 500; }
   .add-list { flex: 0 0 var(--add-list-width); align-self: flex-start; }
 }
 @media (max-width: 650px) {
-  .top { min-height: 69px; }
+  .top { min-height: 69px; flex-wrap: wrap; }
+  .top .account-actions { margin-left: auto; }
   .toolbar { gap: 10px; padding-block: 12px; }
   .filters input { width: clamp(94px, 32vw, 175px); }
   .filters { gap: 5px; }
@@ -200,7 +201,8 @@ legend { font-weight: 500; }
 .top .workspace { color: #e2ebff; }
 .top #rename-board { color: #fff; }
 .top :focus-visible { outline-color: #fff; }
-.top #new { background: #fff; color: var(--accent); border-color: #fff; }
+.top #new, .top #logout { background: #fff; color: var(--accent); border-color: #fff; }
+.top #logout:hover { background: #e2ebff; border-color: #e2ebff; }
 .card { box-shadow: 0 2px 4px #213c700e; }
 .card-header { background: #edf3fc; }
 .diary-avatar { background: #ddecff; color: #2145a3; }
